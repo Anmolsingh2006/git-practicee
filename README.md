@@ -1,2 +1,3 @@
 # git-practicee
-Learning Git and Github for Gsoc
+Learning Git for GSoC 2027.
+My first open-source journey!
